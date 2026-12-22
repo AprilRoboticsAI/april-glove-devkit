@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 740" width="740" height="740" role="img">
+<title>Where the 12 hand and finger IMUs sit, by imu_id</title>
+<rect width="100%" height="100%" rx="10" fill="#ffffff"/>
+<text x="40" y="40" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#1f2430">Right glove, seen from the back of the hand</text>
+<text x="40" y="61" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#667085">Each imu_id belongs to the shaded bone (placement along the bone is schematic)</text>
+<path d="M 248 632 C 242 595, 232 572, 205 552 C 162 522, 118 492, 92 465 C 75 447, 82 418, 104 410 C 125 402, 152 416, 184 440 C 208 458, 224 468, 234 456 C 240 448, 236 418, 231 384 C 224 328, 212 248, 206 196 C 203 170, 218 156, 236 156 C 254 156, 267 170, 270 195 C 276 248, 286 318, 294 360 C 296 370, 308 370, 310 358 C 312 308, 313 214, 315 156 C 316 132, 331 118, 349 118 C 367 118, 381 132, 382 156 C 383 214, 382 308, 384 360 C 385 372, 397 374, 401 362 C 414 316, 434 234, 448 182 C 455 158, 472 148, 489 153 C 506 158, 514 176, 507 200 C 492 252, 470 332, 456 382 C 453 394, 463 402, 471 392 C 492 356, 524 294, 544 256 C 555 236, 574 232, 588 240 C 602 248, 606 266, 595 286 C 572 328, 536 398, 508 456 C 496 484, 488 526, 476 568 C 468 596, 462 616, 458 632 Z" fill="#eef0f3" stroke="#9aa1ad" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="314" y1="584" x2="262" y2="384" stroke="#d0d5dd" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="349" y1="582" x2="348" y2="376" stroke="#d0d5dd" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="384" y1="584" x2="428" y2="394" stroke="#d0d5dd" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="416" y1="592" x2="492" y2="434" stroke="#d0d5dd" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="288.2" y1="593.9" x2="227.8" y2="530.1" stroke="#f6d5da" stroke-width="18" stroke-linecap="round"/>
+<line x1="294" y1="600" x2="222" y2="524" stroke="#d1495b" stroke-opacity="0.45" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="217.0" y1="520.0" x2="165.0" y2="478.0" stroke="#f6d5da" stroke-width="18" stroke-linecap="round"/>
+<line x1="222" y1="524" x2="160" y2="474" stroke="#d1495b" stroke-opacity="0.45" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="155.6" y1="470.8" x2="109.4" y2="437.2" stroke="#f6d5da" stroke-width="18" stroke-linecap="round"/>
+<line x1="160" y1="474" x2="105" y2="434" stroke="#d1495b" stroke-opacity="0.45" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="242" y1="224" x2="235" y2="174" stroke="#c9ced6" stroke-width="2.4" stroke-dasharray="4 4" stroke-linecap="round"/>
+<line x1="261.1" y1="377.0" x2="251.9" y2="303.0" stroke="#faebd0" stroke-width="18" stroke-linecap="round"/>
+<line x1="262" y1="384" x2="251" y2="296" stroke="#e09f3e" stroke-opacity="0.45" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="250.3" y1="290.2" x2="242.7" y2="229.8" stroke="#faebd0" stroke-width="18" stroke-linecap="round"/>
+<line x1="251" y1="296" x2="242" y2="224" stroke="#e09f3e" stroke-opacity="0.45" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="349" y1="200" x2="349" y2="140" stroke="#c9ced6" stroke-width="2.4" stroke-dasharray="4 4" stroke-linecap="round"/>
+<line x1="348.0" y1="368.3" x2="348.0" y2="287.7" stroke="#d4eddd" stroke-width="18" stroke-linecap="round"/>
+<line x1="348" y1="376" x2="348" y2="280" stroke="#3a9d5d" stroke-opacity="0.45" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="348.1" y1="273.6" x2="348.9" y2="206.4" stroke="#d4eddd" stroke-width="18" stroke-linecap="round"/>
+<line x1="348" y1="280" x2="349" y2="200" stroke="#3a9d5d" stroke-opacity="0.45" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="470" y1="232" x2="482" y2="176" stroke="#c9ced6" stroke-width="2.4" stroke-dasharray="4 4" stroke-linecap="round"/>
+<line x1="429.9" y1="386.8" x2="450.1" y2="311.2" stroke="#d1e7f0" stroke-width="18" stroke-linecap="round"/>
+<line x1="428" y1="394" x2="452" y2="304" stroke="#2e86ab" stroke-opacity="0.45" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="453.4" y1="298.2" x2="468.6" y2="237.8" stroke="#d1e7f0" stroke-width="18" stroke-linecap="round"/>
+<line x1="452" y1="304" x2="470" y2="232" stroke="#2e86ab" stroke-opacity="0.45" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="553" y1="314" x2="575" y2="266" stroke="#c9ced6" stroke-width="2.4" stroke-dasharray="4 4" stroke-linecap="round"/>
+<line x1="494.7" y1="428.7" x2="523.3" y2="373.3" stroke="#e4dcf0" stroke-width="18" stroke-linecap="round"/>
+<line x1="492" y1="434" x2="526" y2="368" stroke="#7b5ea7" stroke-opacity="0.45" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="528.2" y1="363.7" x2="550.8" y2="318.3" stroke="#e4dcf0" stroke-width="18" stroke-linecap="round"/>
+<line x1="526" y1="368" x2="553" y2="314" stroke="#7b5ea7" stroke-opacity="0.45" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="324" y="480" width="68" height="48" rx="14" fill="#dde2e8"/>
+<rect x="342.5" y="488.5" width="31.0" height="31.0" rx="15" fill="#ffffff"/>
+<rect x="344.0" y="490.0" width="28.0" height="28.0" rx="14" fill="#4a5568"/>
+<text x="358.0" y="508.9" font-family="Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#ffffff" text-anchor="middle">0</text>
+<circle cx="222.0" cy="524.0" r="4.0" fill="#ffffff" stroke="#d1495b" stroke-width="1.8"/>
+<circle cx="160.0" cy="474.0" r="4.0" fill="#ffffff" stroke="#d1495b" stroke-width="1.8"/>
+<rect x="243.5" y="547.5" width="29.0" height="29.0" rx="14" fill="#ffffff"/>
+<rect x="245.0" y="549.0" width="26.0" height="26.0" rx="13" fill="#d1495b"/>
+<text x="258.0" y="566.7" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<rect x="176.5" y="484.5" width="29.0" height="29.0" rx="14" fill="#ffffff"/>
+<rect x="178.0" y="486.0" width="26.0" height="26.0" rx="13" fill="#d1495b"/>
+<text x="191.0" y="503.7" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">10</text>
+<rect x="118.0" y="439.5" width="29.0" height="29.0" rx="14" fill="#ffffff"/>
+<rect x="119.5" y="441.0" width="26.0" height="26.0" rx="13" fill="#d1495b"/>
+<text x="132.5" y="458.7" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">11</text>
+<text x="78" y="396" font-family="Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#d1495b" text-anchor="middle">thumb</text>
+<circle cx="262.0" cy="384.0" r="4.0" fill="#ffffff" stroke="#e09f3e" stroke-width="1.8"/>
+<circle cx="251.0" cy="296.0" r="4.0" fill="#ffffff" stroke="#e09f3e" stroke-width="1.8"/>
+<circle cx="242.0" cy="224.0" r="4.0" fill="#ffffff" stroke="#e09f3e" stroke-width="1.8"/>
+<rect x="242.0" y="325.5" width="29.0" height="29.0" rx="14" fill="#ffffff"/>
+<rect x="243.5" y="327.0" width="26.0" height="26.0" rx="13" fill="#e09f3e"/>
+<text x="256.5" y="344.7" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">8</text>
+<rect x="232.0" y="245.5" width="29.0" height="29.0" rx="14" fill="#ffffff"/>
+<rect x="233.5" y="247.0" width="26.0" height="26.0" rx="13" fill="#e09f3e"/>
+<text x="246.5" y="264.7" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">9</text>
+<text x="232" y="138" font-family="Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e09f3e" text-anchor="middle">index</text>
+<circle cx="348.0" cy="376.0" r="4.0" fill="#ffffff" stroke="#3a9d5d" stroke-width="1.8"/>
+<circle cx="348.0" cy="280.0" r="4.0" fill="#ffffff" stroke="#3a9d5d" stroke-width="1.8"/>
+<circle cx="349.0" cy="200.0" r="4.0" fill="#ffffff" stroke="#3a9d5d" stroke-width="1.8"/>
+<rect x="333.5" y="313.5" width="29.0" height="29.0" rx="14" fill="#ffffff"/>
+<rect x="335.0" y="315.0" width="26.0" height="26.0" rx="13" fill="#3a9d5d"/>
+<text x="348.0" y="332.7" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<rect x="334.0" y="225.5" width="29.0" height="29.0" rx="14" fill="#ffffff"/>
+<rect x="335.5" y="227.0" width="26.0" height="26.0" rx="13" fill="#3a9d5d"/>
+<text x="348.5" y="244.7" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="349" y="102" font-family="Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#3a9d5d" text-anchor="middle">middle</text>
+<circle cx="428.0" cy="394.0" r="4.0" fill="#ffffff" stroke="#2e86ab" stroke-width="1.8"/>
+<circle cx="452.0" cy="304.0" r="4.0" fill="#ffffff" stroke="#2e86ab" stroke-width="1.8"/>
+<circle cx="470.0" cy="232.0" r="4.0" fill="#ffffff" stroke="#2e86ab" stroke-width="1.8"/>
+<rect x="425.5" y="334.5" width="29.0" height="29.0" rx="14" fill="#ffffff"/>
+<rect x="427.0" y="336.0" width="26.0" height="26.0" rx="13" fill="#2e86ab"/>
+<text x="440.0" y="353.7" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<rect x="446.5" y="253.5" width="29.0" height="29.0" rx="14" fill="#ffffff"/>
+<rect x="448.0" y="255.0" width="26.0" height="26.0" rx="13" fill="#2e86ab"/>
+<text x="461.0" y="272.7" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">7</text>
+<text x="492" y="138" font-family="Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#2e86ab" text-anchor="middle">ring</text>
+<circle cx="492.0" cy="434.0" r="4.0" fill="#ffffff" stroke="#7b5ea7" stroke-width="1.8"/>
+<circle cx="526.0" cy="368.0" r="4.0" fill="#ffffff" stroke="#7b5ea7" stroke-width="1.8"/>
+<circle cx="553.0" cy="314.0" r="4.0" fill="#ffffff" stroke="#7b5ea7" stroke-width="1.8"/>
+<rect x="494.5" y="386.5" width="29.0" height="29.0" rx="14" fill="#ffffff"/>
+<rect x="496.0" y="388.0" width="26.0" height="26.0" rx="13" fill="#7b5ea7"/>
+<text x="509.0" y="405.7" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<rect x="525.0" y="326.5" width="29.0" height="29.0" rx="14" fill="#ffffff"/>
+<rect x="526.5" y="328.0" width="26.0" height="26.0" rx="13" fill="#7b5ea7"/>
+<text x="539.5" y="345.7" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="590" y="226" font-family="Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#7b5ea7" text-anchor="middle">little</text>
+<rect x="244" y="632" width="218" height="44" rx="10" fill="#dfe3e8" stroke="#9aa1ad" stroke-width="2"/>
+<text x="353" y="651" font-family="Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#1f2430" text-anchor="middle">wrist cuff</text>
+<text x="353" y="667" font-family="Helvetica,Arial,sans-serif" font-size="11.5" fill="#667085" text-anchor="middle">camera + cuff IMU (/wrist-imu/raw)</text>
+<line x1="120" y1="706" x2="156" y2="706" stroke="#d1e7f0" stroke-width="10" stroke-linecap="round"/>
+<rect x="129.0" y="697.0" width="18.0" height="18.0" rx="9" fill="#2e86ab"/>
+<text x="138.0" y="709.8" font-family="Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">n</text>
+<text x="166" y="710" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#1f2430">bone with IMU (imu_id)</text>
+<circle cx="338.0" cy="706.0" r="4.0" fill="#ffffff" stroke="#8f98a6" stroke-width="1.8"/>
+<text x="350" y="710" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#667085">joint</text>
+<line x1="414" y1="706" x2="444" y2="706" stroke="#c9ced6" stroke-width="2.4" stroke-dasharray="4 4" stroke-linecap="round"/>
+<text x="454" y="710" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#667085">fingertip (no IMU)</text>
+</svg>

@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "april-glove-devkit"
+version = "0.0.1"
+description = "Offload April Glove SD-card recordings into one MCAP per take and read them back."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+dependencies = [
+    "april-glove",
+    "av>=18.1.1",
+    "foxglove-schemas-protobuf>=0.4.0",
+    "mcap>=1.3",
+    "mcap-protobuf-support>=0.5",
+    "numpy>=1.26",
+    "opencv-python-headless>=4.13.0.90,<5",
+    "scipy>=1.13",
+]
+
+[project.scripts]
+april-glove = "april_glove_devkit.cli:main"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.12",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/april_glove_devkit"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.uv.sources]
+april-glove = { url = "https://github.com/AprilRoboticsAI/april-glove-devkit/releases/download/wheel-0.1.0/april_glove-0.1.0-py3-none-any.whl" }

@@ -1,0 +1,38 @@
+# Run with prek (https://prek.j178.dev):
+#
+#     uv tool install prek && prek install
+#
+# `prek run --all-files` runs the same hooks over the whole tree.
+repos:
+  # ruff comes from the `dev` dependency group, not a ruff-pre-commit rev, so
+  # pyproject.toml and uv.lock are the only place its version is stated.
+  # `--only-group` uses a cached ephemeral env and leaves .venv alone.
+  - repo: local
+    hooks:
+      - id: ruff-check
+        name: ruff check
+        entry: uv run --frozen --only-group dev ruff check --force-exclude --fix
+        language: system
+        types_or: [python, pyi]
+        require_serial: true
+
+      - id: ruff-format
+        name: ruff format
+        entry: uv run --frozen --only-group dev ruff format --force-exclude
+        language: system
+        types_or: [python, pyi]
+        require_serial: true
+
+  - repo: https://github.com/astral-sh/uv-pre-commit
+    rev: 0.13.5
+    hooks:
+      # `uv lock --check` reports a lock that has drifted from pyproject.toml
+      # without rewriting it; re-lock with `uv lock`.
+      - id: uv-lock
+        args: [--check]
+
+  # Keys, tokens and passwords are stopped before they reach a commit.
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.30.1
+    hooks:
+      - id: gitleaks

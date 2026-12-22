@@ -1,0 +1,53 @@
+{
+  "configById": {
+    "Image!leftCamera": {
+      "imageMode": {
+        "imageTopic": "/left/camera/video"
+      },
+      "synchronize": false,
+      "foxglovePanelTitle": "Left wrist camera"
+    },
+    "Image!rightCamera": {
+      "imageMode": {
+        "imageTopic": "/right/camera/video"
+      },
+      "synchronize": false,
+      "foxglovePanelTitle": "Right wrist camera"
+    },
+    "Image!leftPressure": {
+      "imageMode": {
+        "imageTopic": "/left/pressure/hand"
+      },
+      "synchronize": false,
+      "foxglovePanelTitle": "Left pressure"
+    },
+    "Image!rightPressure": {
+      "imageMode": {
+        "imageTopic": "/right/pressure/hand"
+      },
+      "synchronize": false,
+      "foxglovePanelTitle": "Right pressure"
+    }
+  },
+  "globalVariables": {},
+  "userNodes": {},
+  "playbackConfig": {
+    "speed": 1
+  },
+  "layout": {
+    "direction": "row",
+    "splitPercentage": 50,
+    "first": {
+      "direction": "column",
+      "splitPercentage": 45,
+      "first": "Image!leftCamera",
+      "second": "Image!leftPressure"
+    },
+    "second": {
+      "direction": "column",
+      "splitPercentage": 45,
+      "first": "Image!rightCamera",
+      "second": "Image!rightPressure"
+    }
+  }
+}

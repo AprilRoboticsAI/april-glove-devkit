@@ -1,0 +1,16 @@
+.DS_Store
+.venv/
+.ruff_cache/
+.vscode/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Recordings are never source: neither what comes off a card nor what is merged from it.
+/recordings/
+/samples/
+*.mcap
+*.mcap.part*
+*.partial
